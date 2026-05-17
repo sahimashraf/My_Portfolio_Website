@@ -1,0 +1,1852 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ashraful Islam Sahim — Full Stack Laravel Developer & Graphic Designer based in Dhaka, Bangladesh. Available for remote work."
+    />
+    <meta name="theme-color" content="#070d12" />
+    <title>Ashraful Islam — Full Stack Developer</title>
+    <!-- Preconnect for speed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <!-- Font with display=swap for fast render -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome deferred -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    /></noscript>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="loading">
+      <div id="loader">
+      <div class="ld-inner">
+        <!-- Logo with ring progress -->
+        <div class="ld-logo-wrap">
+          <!-- SVG ring -->
+          <div class="ld-logo-ring">
+            <svg viewBox="0 0 86 86" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#0ea5e9" />
+                  <stop offset="50%" stop-color="#22d3ee" />
+                  <stop offset="100%" stop-color="#38bdf8" />
+                </linearGradient>
+              </defs>
+              <circle class="ld-ring-track" cx="43" cy="43" r="40" />
+              <circle
+                class="ld-ring-progress"
+                cx="43"
+                cy="43"
+                r="40"
+                id="ringProgress"
+              />
+            </svg>
+          </div>
+
+          <!-- Orbiting particles -->
+          <span
+            class="ld-particle"
+            style="
+              width: 5px;
+              height: 5px;
+              animation-duration: 3s;
+              animation-delay: 0s;
+              top: 50%;
+              left: 50%;
+              margin: -2.5px;
+            "
+          ></span>
+          <span
+            class="ld-particle"
+            style="
+              width: 3px;
+              height: 3px;
+              animation-duration: 4s;
+              animation-delay: -1.5s;
+              top: 50%;
+              left: 50%;
+              margin: -1.5px;
+              opacity: 0.4;
+            "
+          ></span>
+          <span
+            class="ld-particle"
+            style="
+              width: 4px;
+              height: 4px;
+              animation-duration: 5s;
+              animation-delay: -2s;
+              top: 50%;
+              left: 50%;
+              margin: -2px;
+              opacity: 0.6;
+            "
+          ></span>
+
+          <!-- Logo box -->
+          <div class="ld-logo-box">
+            <span class="ld-logo-text">AS</span>
+          </div>
+        </div>
+
+        <!-- Name -->
+        <div class="ld-name">Ashraful <span>Islam</span></div>
+        <div class="ld-role">Full Stack Developer &amp; Designer</div>
+
+        <!-- Progress -->
+        <div class="ld-progress-wrap">
+          <div class="ld-progress-top">
+            <span class="ld-progress-label">Loading</span>
+            <span class="ld-progress-pct" id="ldPct">0%</span>
+          </div>
+          <div class="ld-bar-track">
+            <div class="ld-bar-fill" id="ldBar"></div>
+          </div>
+          <div class="ld-status" id="ldStatus">Initialising...</div>
+        </div>
+
+        <!-- Skill dots -->
+        <div class="ld-skills">
+          <div class="ld-skill-dot" id="sd0"></div>
+          <div class="ld-skill-dot" id="sd1"></div>
+          <div class="ld-skill-dot" id="sd2"></div>
+          <div class="ld-skill-dot" id="sd3"></div>
+          <div class="ld-skill-dot" id="sd4"></div>
+          <div class="ld-skill-dot" id="sd5"></div>
+          <div class="ld-skill-dot" id="sd6"></div>
+        </div> 
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+     LOADING SCREEN
+     
+══════════════════════════════════════ -->
+    <!-- ─── NAVBAR ─── -->
+    <nav id="navbar">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">AS</span>
+        <span class="logo-text">Ashraf</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-btn" id="themeBtn">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="#contact" class="hire-btn"
+          ><i class="fa-solid fa-bolt"></i> Hire Me</a
+        >
+        <button class="ham-btn" id="hamBtn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile nav -->
+    <div class="mob-nav" id="mobNav">
+      <a href="#about" onclick="closeMob()">About</a>
+      <a href="#skills" onclick="closeMob()">Skills</a>
+      <a href="#services" onclick="closeMob()">Services</a>
+      <a href="#projects" onclick="closeMob()">Projects</a>
+      <a href="#resume" onclick="closeMob()">Resume</a>
+      <a href="#contact" onclick="closeMob()">Contact</a>
+    </div>
+
+    <!-- ─── HERO ─── -->
+    <section id="hero">
+      <div class="glow-dot gd1"></div>
+      <div class="glow-dot gd2"></div>
+      <div class="hero-wrap container">
+        <!-- LEFT -->
+        <div class="hero-left fade-in">
+          <div class="hero-availability">
+            <span class="avail-pulse"></span>
+            Open to remote opportunities
+          </div>
+
+          <p class="hero-greeting">
+            <i class="fa-solid fa-hand-wave"></i> Hello there!
+          </p>
+
+          <h1 class="hero-name">
+            I'm <span class="sky">Ashraful</span><br />Islam Sahim
+          </h1>
+
+          <p class="hero-role">
+            <strong>Full Stack Laravel Developer</strong> & Graphic Designer<br />
+            building clean, scalable web apps that people love.
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-n">3+</div>
+              <div class="stat-l">Years Experience</div>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat-item">
+              <div class="stat-n">5+</div>
+              <div class="stat-l">Years in Design</div>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat-item">
+              <div class="stat-n">10+</div>
+              <div class="stat-l">Projects Delivered in Design</div>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn-solid"
+              ><i class="fa-solid fa-folder-open"></i> View My Work</a
+            >
+            <a href="my_resume.pdf" download class="btn-ghost"
+              ><i class="fa-solid fa-download"></i> Download CV</a
+            >
+          </div>
+
+          <div class="hero-socials">
+            <a target="_blank" href="https://www.linkedin.com/in/sahimashraf" class="social-link" title="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a target="_blank" href="https://www.github.com/sahimashraf" class="social-link" title="GitHub"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a target="_blank" href="https://www.facebook.com/sahimashraff" class="social-link" title="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a target="_blank" href="https://www.instagram.com/sahimashraf_" class="social-link" title="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a target="_blank" href="https://x.com/sahimashraf" class="social-link" title="X"
+              ><i class="fa-brands fa-x-twitter"></i></a>
+            <a target="_blank" href="https://www.behance.net/sahimashraf" class="social-link" title="Behance"
+              ><i class="fa-brands fa-behance"></i
+            ></a>
+            <a target="_blank" href="https://www.reddit.com/user/Fantastic_Panic9993/" class="social-link" title="Reddit"
+              ><i class="fa-brands fa-reddit"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="hero-right fade-in d2">
+          <div class="photo-frame">
+            <div class="orbit"></div>
+            <div class="orbit2"></div>
+            <div class="photo-blob"></div>
+            <div class="photo-inner">
+              <!-- Replace with your actual photo: <img src="./img/Headshot Sahim.jpg" alt="Ashraf"> -->
+               <img src="./img/headshot img.jpeg" alt="Ashraf">
+            </div>
+
+            <div class="float-tag t1">
+              <i class="fa-brands fa-laravel"></i>
+              <div>
+                <strong>Laravel</strong
+                ><span class="float-sub">Back-End Dev</span>
+              </div>
+            </div>
+            <div class="float-tag t2">
+              <i class="fa-solid fa-palette"></i>
+              <div>
+                <strong>UI Design</strong
+                ><span class="float-sub">Clean & Modern</span>
+              </div>
+            </div>
+            <div class="float-tag t3">
+              <i class="fa-brands fa-bootstrap"></i>
+              <div>
+                <strong>Bootstarp</strong><span class="float-sub">Front-End</span>
+              </div>
+            </div>
+            <div class="float-tag t4">
+              <i class="fa-solid fa-code"></i>
+              <div>
+                <strong>Full Stack</strong
+                ><span class="float-sub">PHP + JS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-img-side fade-in">
+            <div class="about-card">
+              <img src="./img/about img.jpeg" alt="Ashraf">
+              <!-- <span class="about-card-placeholder">AS</span> -->
+            </div>
+            <div class="info-pill exp">
+              <div class="pill-num">3+</div>
+              <div class="pill-lbl">Years of Experience</div>
+            </div>
+            <div class="info-pill location">           
+              <i class="fa-solid fa-location-dot pill-icon"></i>
+              <div>
+                <div class="pill-lbl">Based in</div>
+                <div style="font-size: 0.82rem; font-weight: 600">
+                  Dhaka, Bangladesh
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text-side fade-in d2">
+            <span class="sec-eyebrow">About Me</span>
+            <h2 class="sec-heading">
+              I'm <span class="hl">Ashraful Islam</span>
+            </h2>
+            <div class="line-accent">
+              <span></span><span></span><span></span>
+            </div>
+
+            <p class="about-bio">
+              I'm a skilled
+              <strong style="color: var(--text); font-weight: 600"
+                >Full Stack Web Developer</strong
+              >
+              with 3+ years of hands-on experience building robust,
+              user-friendly web applications using
+              <strong style="color: var(--accent)">Laravel, PHP, Vue.js</strong>
+              and modern front-end tools.
+            </p>
+
+            <p class="about-bio">
+              I also bring 5+ years of
+              <strong style="color: var(--text); font-weight: 600"
+                >Graphic Design</strong
+              >
+              experience — creating professional logos, brand identities, and
+              original visual designs that communicate powerfully.
+            </p>
+
+            <div class="about-details">
+              <div class="detail-item">
+                <div class="detail-icon"><i class="fa-solid fa-user"></i></div>
+                <div>
+                  <div class="detail-lbl">Name</div>
+                  <div class="detail-val">Ashraful Islam Sahim</div>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <div class="detail-lbl">Email</div>
+                  <div class="detail-val">ashrafulislamsahim@gmail.com</div>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <div class="detail-lbl">Location</div>
+                  <div class="detail-val">Dhaka, Bangladesh</div>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <div>
+                  <div class="detail-lbl">Status</div>
+                  <div class="detail-val" style="color: #34d399">
+                    Available for hire
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tag-cloud">
+              <span class="tag sky">Laravel</span
+              ><span class="tag sky">PHP</span>
+              <span class="tag sky">Vue.js</span
+              ><span class="tag sky">Livewire</span>
+              <span class="tag">HTML5</span><span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span
+              ><span class="tag">Bootstrap 5</span>
+              <span class="tag">Tailwind CSS</span
+              ><span class="tag">Figma</span> <span class="tag">Photoshop</span
+              ><span class="tag">Illustrator</span>
+            </div>
+
+            <a
+              href="my_resume.pdf"
+              download
+              class="btn-solid"
+              style="width: fit-content"
+            >
+              <i class="fa-solid fa-download"></i> Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILLS ─── -->
+    <section id="skills">
+      <div class="container">
+        <div
+          class="sec-head fade-in"
+          style="text-align: center; margin-bottom: 3.5rem"
+        >
+          <span class="sec-eyebrow">My Skills</span>
+          <h2 class="sec-heading">Technologies I Work With</h2>
+          <div class="line-accent center">
+            <span></span><span></span><span></span>
+          </div>
+          <p class="sec-lead" style="margin: 0 auto">
+            A full stack toolkit — from pixel-perfect interfaces to robust
+            server-side systems.
+          </p>
+        </div>
+
+        <div class="skills-layout fade-in d1">
+          <div class="skills-left">
+            <h3>Filter by Category</h3>
+            <p>
+              I work across the full web stack — click a category to explore.
+            </p>
+            <div class="skills-cat-btns">
+              <button class="cat-btn active" data-cat="all">
+                <i class="fa-solid fa-layer-group"></i> All Skills
+              </button>
+              <button class="cat-btn" data-cat="frontend">
+                <i class="fa-solid fa-desktop"></i> Front-End
+              </button>
+              <button class="cat-btn" data-cat="backend">
+                <i class="fa-solid fa-server"></i> Back-End
+              </button>
+              <button class="cat-btn" data-cat="design">
+                <i class="fa-solid fa-pen-nib"></i> Design
+              </button>
+            </div>
+          </div>
+          <div class="skills-grid" id="skillsGrid">
+            <!-- skills injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SERVICES ─── -->
+    <section id="services">
+      <div class="container">
+        <div
+          class="sec-head fade-in"
+          style="text-align: center; margin-bottom: 3.5rem"
+        >
+          <span class="sec-eyebrow">Services</span>
+          <h2 class="sec-heading">What I Can Do For You</h2>
+          <div class="line-accent center">
+            <span></span><span></span><span></span>
+          </div>
+          <p class="sec-lead" style="margin: 0 auto">
+            Expert solutions tailored to your digital needs — from pixel-perfect
+            design to scalable code.
+          </p>
+        </div>
+        <div class="services-grid fade-in d1">
+          <div class="srv-card">
+            <div class="srv-ico a"><i class="fa-solid fa-code"></i></div>
+            <h3 class="srv-title">Web Development</h3>
+            <p class="srv-desc">
+              Robust Laravel web applications with clean architecture, APIs, and
+              full back-end functionality built for performance and scale.
+            </p>
+          </div>
+          <div class="srv-card">
+            <div class="srv-ico b"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3 class="srv-title">Web Design</h3>
+            <p class="srv-desc">
+              Sleek, modern interfaces that captivate users. I design with Figma
+              and bring it to life with HTML, CSS & Tailwind.
+            </p>
+          </div>
+          <div class="srv-card">
+            <div class="srv-ico c">
+              <i class="fa-solid fa-mobile-screen"></i>
+            </div>
+            <h3 class="srv-title">Responsive Design</h3>
+            <p class="srv-desc">
+              Mobile-first, fully responsive layouts that adapt beautifully
+              across every screen size and device type.
+            </p>
+          </div>
+          <div class="srv-card">
+            <div class="srv-ico a"><i class="fa-solid fa-palette"></i></div>
+            <h3 class="srv-title">Graphic Design</h3>
+            <p class="srv-desc">
+              Striking visuals from logos to marketing collateral —
+              communicating your brand's identity with creativity and precision.
+            </p>
+          </div>
+          <div class="srv-card">
+            <div class="srv-ico b"><i class="fa-solid fa-pen-nib"></i></div>
+            <h3 class="srv-title">UI/UX Design</h3>
+            <p class="srv-desc">
+              Intelligent, human-centered design with intuitive navigation and
+              engaging user experiences that drive results.
+            </p>
+          </div>
+          <div class="srv-card">
+            <div class="srv-ico c">
+              <i class="fa-solid fa-bezier-curve"></i>
+            </div>
+            <h3 class="srv-title">Logo Design</h3>
+            <p class="srv-desc">
+              Distinctive, timeless logos that capture your brand's spirit and
+              create a lasting impression in any market.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PROJECTS ─── -->
+    <section id="projects">
+      <div class="container">
+        <div
+          class="sec-head fade-in"
+          style="text-align: center; margin-bottom: 3rem"
+        >
+          <span class="sec-eyebrow">Portfolio</span>
+          <h2 class="sec-heading">My Recent Works</h2>
+          <div class="line-accent center">
+            <span></span><span></span><span></span>
+          </div>
+          <p class="sec-lead" style="margin: 0 auto">
+            A curated selection of projects showcasing my skills in development
+            and design.
+          </p>
+        </div>
+        <div class="proj-filter fade-in d1">
+          <button class="filt-btn on" data-filter="all">All</button>
+          <button class="filt-btn" data-filter="laravel">Laravel</button>
+          <button class="filt-btn" data-filter="vue">Vue.js & Laravel</button>
+          <button class="filt-btn" data-filter="php">PHP</button>
+          <button class="filt-btn" data-filter="design">Design</button>
+        </div>
+        <div class="proj-grid fade-in d2" id="projGrid">
+          <!-- Cards rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILL POPUP ─── -->
+    <div class="sk-popup-overlay" id="skOverlay">
+      <div class="sk-popup" id="skPopup">
+        <button class="sk-popup-close" id="skClose">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="sk-popup-banner" id="skBanner">
+          <div class="sk-popup-icon-wrap" id="skIconWrap"></div>
+          <div class="sk-popup-title-wrap">
+            <div class="sk-popup-name" id="skName"></div>
+            <span class="sk-popup-cat" id="skCat"></span>
+          </div>
+        </div>
+        <div class="sk-popup-body">
+          <div class="sk-popup-stats">
+            <div class="sk-circle-wrap">
+              <svg
+                class="sk-circle-svg"
+                width="100"
+                height="100"
+                viewBox="0 0 100 100"
+              >
+                <defs>
+                  <linearGradient id="skGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#0ea5e9" />
+                    <stop offset="100%" stop-color="#22d3ee" />
+                  </linearGradient>
+                </defs>
+                <circle class="sk-circle-track" cx="50" cy="50" r="45" />
+                <circle
+                  class="sk-circle-fill"
+                  cx="50"
+                  cy="50"
+                  r="45"
+                  id="skCircle"
+                />
+              </svg>
+              <div class="sk-circle-label">
+                <span class="sk-circle-pct" id="skCirclePct">0%</span>
+                <span class="sk-circle-sub">proficiency</span>
+              </div>
+            </div>
+            <div class="sk-popup-right">
+              <p class="sk-popup-desc" id="skDesc"></p>
+              <div class="sk-level-wrap">
+                <span class="sk-level-label">Level:</span>
+                <div class="sk-level-bars" id="skLevelBars">
+                  <div class="sk-level-bar"></div>
+                  <div class="sk-level-bar"></div>
+                  <div class="sk-level-bar"></div>
+                  <div class="sk-level-bar"></div>
+                  <div class="sk-level-bar"></div>
+                </div>
+              </div>
+              <div class="sk-uses" id="skUses"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── LIGHTBOX MODAL ─── -->
+    <div class="lb-overlay" id="lbOverlay">
+      <div class="lb-box" id="lbBox">
+        <button class="lb-close" id="lbClose">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <!-- Left panel -->
+        <div class="lb-panel-left" id="lbLeft"></div>
+        <!-- Right panel -->
+        <div class="lb-panel-right" id="lbRight"></div>
+        <!-- Prev / Next project nav -->
+        <div class="lb-proj-nav">
+          <button class="lb-pn-btn" id="lbPrev" title="Previous project">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button class="lb-pn-btn" id="lbNext" title="Next project">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── ALL PROJECTS FULL PAGE ─── -->
+    <div id="allProjectsPage">
+      <div class="ap-header">
+        <button class="ap-back" id="apBack">
+          <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+        </button>
+        <div class="ap-title-wrap">
+          <div class="ap-heading">All Projects</div>
+          <div class="ap-sub" id="apSubCount"></div>
+        </div>
+        <div style="width: 120px"></div>
+      </div>
+      <div class="ap-body">
+        <div class="ap-filter" id="apFilter">
+          <button class="filt-btn on" data-filter="all">All</button>
+          <button class="filt-btn" data-filter="laravel">Laravel</button>
+          <button class="filt-btn" data-filter="vue">Vue.js & Laravel</button>
+          <button class="filt-btn" data-filter="php">PHP</button>
+          <button class="filt-btn" data-filter="design">Design</button>
+        </div>
+        <div class="ap-grid" id="apGrid"></div>
+      </div>
+    </div>
+
+    <!-- ─── RESUME ─── -->
+    <section id="resume">
+      <div class="container">
+        <div
+          class="sec-head fade-in"
+          style="text-align: center; margin-bottom: 3.5rem"
+        >
+          <span class="sec-eyebrow">Resume</span>
+          <h2 class="sec-heading">Education & Experience</h2>
+          <div class="line-accent center">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="resume-grid fade-in d1">
+          <div>
+            <div class="res-col-title">
+              <i class="fa-solid fa-graduation-cap"></i> Education
+            </div>
+            <div class="tl">
+              <div class="tl-item">
+                <span class="tl-year">2019 — 2024</span>
+                <div class="tl-title">
+                  Diploma in Computer Science & Engineering
+                </div>
+                <div class="tl-sub">
+                  Completed a Diploma in Computer Science & Engineering with a strong focus on software development and problem-solving. Skilled in building full-stack web applications using modern technologies, along with a solid foundation in database management and system design. Also bring a creative edge from graphic design experience to craft user-friendly digital solutions.
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2017 — 2019</span>
+                <div class="tl-title">Secondary School Certificate (SSC)</div>
+                <div class="tl-sub">
+                  Completed secondary education with a strong academic foundation, developing analytical thinking, discipline, and problem-solving skills that support my technical learning journey.
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2016 — 2017</span>
+                <div class="tl-title">Junior School Certificate (JSC)</div>
+                <div class="tl-sub">
+                 Successfully completed junior school education.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="res-col-title">
+              <i class="fa-solid fa-briefcase"></i> Experience
+            </div>
+            <div class="tl">
+              <div class="tl-item">
+                <span class="tl-year">2023 — Present</span>
+                <div class="tl-title">Back-End Developer</div>
+                <div class="tl-sub">
+                  Developing scalable backend systems using Laravel and PHP, including RESTful APIs, database architecture, and server-side logic. Focused on writing clean, maintainable code and optimizing application performance.
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2022 — 2023</span>
+                <div class="tl-title">Front-End Developer</div>
+                <div class="tl-sub">
+                  Built responsive and user-friendly interfaces using HTML, CSS, JavaScript, Bootstrap, and Tailwind CSS. Focused on creating clean UI designs with smooth user experience and cross-device compatibility.
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2019 — 2022</span>
+                <div class="tl-title">Graphic Designer (Freelance)</div>
+                <div class="tl-sub">
+                  Delivered professional branding, logo, and visual design solutions for international clients. Combined creativity with strategic thinking to produce impactful and visually appealing designs.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── TESTIMONIALS ─── -->
+    <section id="testimonials">
+      <div class="container">
+        <div
+          class="sec-head fade-in"
+          style="text-align: center; margin-bottom: 3.5rem"
+        >
+          <span class="sec-eyebrow">Testimonials</span>
+          <h2 class="sec-heading">What Clients Say</h2>
+          <div class="line-accent center">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="test-grid fade-in d1">
+          <div class="test-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">
+              "Good experience. Ashraf was very professional and very able to
+              make changes quickly. Will definitely work with him again!"
+            </p>
+            <div class="test-author">
+              <div class="test-avatar">M</div>
+              <div>
+                <div class="test-name">Mguldan</div>
+                <div class="test-loc">
+                  <i class="fa-solid fa-location-dot"></i> United States
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="test-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">
+              "Outstanding logo! Creative, professional, timely delivery.
+              Completely exceeded my expectations!"
+            </p>
+            <div class="test-author">
+              <div class="test-avatar">T</div>
+              <div>
+                <div class="test-name">Trisha J.</div>
+                <div class="test-loc">
+                  <i class="fa-solid fa-location-dot"></i> United States
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="test-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">
+              "Excellent logo design! Captured my vision perfectly. The
+              attention to detail and creative approach were outstanding."
+            </p>
+            <div class="test-author">
+              <div class="test-avatar">B</div>
+              <div>
+                <div class="test-name">Brainiactax</div>
+                <div class="test-loc">
+                  <i class="fa-solid fa-location-dot"></i> United States
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section id="contact">
+      <div class="container">
+        <div
+          class="sec-head fade-in"
+          style="text-align: center; margin-bottom: 3.5rem"
+        >
+          <span class="sec-eyebrow">Contact</span>
+          <h2 class="sec-heading">Let's Work Together</h2>
+          <div class="line-accent center">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="contact-layout fade-in d1">
+          <div class="contact-left">
+            <h3>Got a project in mind?</h3>
+            <p>
+              I'm open to remote opportunities worldwide. Whether it's a full
+              project, freelance work, or just a question — I'd love to hear
+              from you. I respond within 24 hours.
+            </p>
+            <div class="con-item">
+              <div class="con-ico"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="con-lbl">Phone</div>
+                <div class="con-val">+880190-2659973</div>
+                <div class="con-val">+880179-9482172</div>
+              </div>
+            </div>
+            <div class="con-item">
+              <div class="con-ico"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="con-lbl">Email</div>
+                <div class="con-val">ashrafulislamsahim@gmail.com</div>
+              </div>
+            </div>
+            <div class="con-item">
+              <div class="con-ico">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="con-lbl">Address</div>
+                <div class="con-val">Munshiganj Sadar, Munshiganj</div>
+                <div class="con-val">Dhaka, Bangladesh</div>
+              </div>
+            </div>
+            <div class="con-socials">
+              <a href="#" title="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" title="Behance"
+                ><i class="fa-brands fa-behance"></i
+              ></a>
+              <a href="#" title="Skype"><i class="fa-brands fa-skype"></i></a>
+            </div>
+          </div>
+<form action="https://formspree.io/f/xreoezdj" method="POST">
+  <div class="contact-form-wrap">
+
+    <div class="form-row2">
+      <div class="f-group">
+        <label>First Name</label>
+        <input type="text" name="first_name" placeholder="John" required />
+      </div>
+
+      <div class="f-group">
+        <label>Last Name</label>
+        <input type="text" name="last_name" placeholder="Doe" required />
+      </div>
+    </div>
+
+    <div class="form-row2">
+      <div class="f-group">
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="john@example.com" required />
+      </div>
+
+      <div class="f-group">
+        <label>Phone Number</label>
+        <input type="text" name="phone" placeholder="+1 234 567 890" />
+      </div>
+    </div>
+
+    <div class="f-group">
+      <label>Message</label>
+      <textarea name="message" placeholder="Tell me about your project or idea..." required></textarea>
+    </div>
+
+    <!-- Optional: redirect after submit -->
+    <!-- <input type="hidden" name="_redirect" value="https://yourdomain.com/thank-you.html"> -->
+
+    <button class="btn-solid" type="submit" style="width: 100%; justify-content: center; margin-top: 0.25rem">
+      <i class="fa-solid fa-paper-plane"></i> Send Message
+    </button>
+
+  </div>
+</form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">AI</span>
+        <span class="logo-text">Ashraf</span>
+      </a>
+      <ul class="foot-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Portfolio</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="foot-copy">
+        © 2024 All rights reserved by <span>Ashraful Islam Sahim</span>
+      </p>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scrollTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script>
+      /* ══════════════════════════════════════
+     SKILLS DATA
+  ══════════════════════════════════════ */
+
+  const form = document.querySelector("form");
+
+  form.addEventListener("submit", function () {
+    setTimeout(() => {
+      form.reset();
+    }, 100); // small delay to allow submission
+  });
+      const skills = [
+        {
+          name: "HTML5",
+          pct: 95,
+          cat: "frontend",
+          icon: "fa-brands fa-html5",
+          color: "#e34f26",
+          desc: "Expert level HTML5 — semantic markup, accessibility, SEO-friendly structure and modern web standards.",
+          uses: [
+            "Semantic Markup",
+            "SEO Structure",
+            "Accessibility",
+            "Forms & Validation",
+          ],
+        },
+        {
+          name: "CSS3",
+          pct: 90,
+          cat: "frontend",
+          icon: "fa-brands fa-css3-alt",
+          color: "#1572b6",
+          desc: "Advanced CSS3 — Flexbox, Grid, custom properties, animations, and responsive design mastery.",
+          uses: [
+            "Flexbox & Grid",
+            "Animations",
+            "Custom Properties",
+            "Responsive Design",
+          ],
+        },
+        {
+          name: "JavaScript",
+          pct: 70,
+          cat: "frontend",
+          icon: "fa-brands fa-js",
+          color: "#f0db4f",
+          desc: "Solid JavaScript fundamentals — DOM manipulation, ES6+, async/await, fetch API and event handling.",
+          uses: [
+            "DOM Manipulation",
+            "ES6+ Syntax",
+            "Fetch API",
+            "Event Handling",
+          ],
+        },
+        {
+          name: "Bootstrap",
+          pct: 95,
+          cat: "frontend",
+          icon: "fa-brands fa-bootstrap",
+          color: "#7952b3",
+          desc: "Advanced Bootstrap 5 — custom theming, grid system, components and utility classes at expert level.",
+          uses: [
+            "Grid System",
+            "Custom Theming",
+            "Components",
+            "Utility Classes",
+          ],
+        },
+        {
+          name: "Tailwind",
+          pct: 80,
+          cat: "frontend",
+          icon: "fa-solid fa-wind",
+          color: "#38bdf8",
+          desc: "Proficient Tailwind CSS — utility-first workflow, custom config, JIT mode and component extraction.",
+          uses: ["Utility-First", "Custom Config", "JIT Mode", "Dark Mode"],
+        },
+        {
+          name: "Vue.js",
+          pct: 65,
+          cat: "frontend",
+          icon: "fa-brands fa-vuejs",
+          color: "#42b883",
+          desc: "Comfortable with Vue 3 — components, Composition API, Vuex state management and Vue Router.",
+          uses: [
+            "Components",
+            "Composition API",
+            "Vue Router",
+            "State Management",
+          ],
+        },
+        {
+          name: "Laravel",
+          pct: 70,
+          cat: "backend",
+          icon: "fa-brands fa-laravel",
+          color: "#ff2d20",
+          desc: "Core Laravel skills — MVC architecture, Eloquent ORM, Blade templates, middleware and REST APIs.",
+          uses: ["MVC Architecture", "Eloquent ORM", "REST APIs", "Middleware"],
+        },
+        {
+          name: "PHP",
+          pct: 70,
+          cat: "backend",
+          icon: "fa-brands fa-php",
+          color: "#8892be",
+          desc: "Solid PHP — OOP principles, procedural scripting, form handling, sessions and database interaction.",
+          uses: ["OOP Principles", "Sessions", "Database", "Form Handling"],
+        },
+        {
+          name: "Git",
+          pct: 80,
+          cat: "backend",
+          icon: "fa-brands fa-git-alt",
+          color: "#f05032",
+          desc: "Confident with Git — branching, merging, rebasing, resolving conflicts and maintaining clean history.",
+          uses: ["Branching", "Merging", "Pull Requests", "Version Control"],
+        },
+        {
+          name: "GitHub",
+          pct: 85,
+          cat: "backend",
+          icon: "fa-brands fa-github",
+          color: "#94a3b8",
+          desc: "Daily GitHub user — repositories, issues, pull requests, GitHub Pages and collaborative workflows.",
+          uses: [
+            "Repositories",
+            "Pull Requests",
+            "GitHub Pages",
+            "Collaboration",
+          ],
+        },
+        {
+          name: "Figma",
+          pct: 60,
+          cat: "design",
+          icon: "fa-brands fa-figma",
+          color: "#f24e1e",
+          desc: "Comfortable in Figma for UI design — wireframes, components, auto-layout and design handoff.",
+          uses: [
+            "Wireframing",
+            "UI Components",
+            "Auto Layout",
+            "Design Handoff",
+          ],
+        },
+        {
+          name: "Adobe XD",
+          pct: 80,
+          cat: "design",
+          icon: "fa-solid fa-pen-ruler",
+          color: "#ff26be",
+          desc: "Proficient in Adobe XD — prototyping, interactive flows, responsive resize and asset export.",
+          uses: [
+            "Prototyping",
+            "Interactive Flows",
+            "Responsive Resize",
+            "Asset Export",
+          ],
+        },
+        {
+          name: "Photoshop",
+          pct: 85,
+          cat: "design",
+          icon: "fa-solid fa-image",
+          color: "#31a8ff",
+          desc: "Advanced Photoshop — photo editing, compositing, layer styles, smart objects and web export.",
+          uses: ["Photo Editing", "Compositing", "Layer Styles", "Web Export"],
+        },
+        {
+          name: "Illustrator",
+          pct: 95,
+          cat: "design",
+          icon: "fa-solid fa-bezier-curve",
+          color: "#ff9a00",
+          desc: "Expert Illustrator — vector illustration, logo design, typography, gradient mesh and brand identity.",
+          uses: ["Vector Art", "Logo Design", "Typography", "Brand Identity"],
+        },
+      ];
+
+      const catLabels = {
+        frontend: "Front-End",
+        backend: "Back-End",
+        design: "Design",
+      };
+      function getLevel(pct) {
+        if (pct >= 90) return 5;
+        if (pct >= 75) return 4;
+        if (pct >= 60) return 3;
+        if (pct >= 45) return 2;
+        return 1;
+      }
+
+      function renderSkills(filter) {
+        const grid = document.getElementById("skillsGrid");
+        const list =
+          filter === "all" ? skills : skills.filter((s) => s.cat === filter);
+        grid.innerHTML = list
+          .map(
+            (s) => `
+      <div class="sk-card" data-name="${s.name}">
+        <div class="sk-overlay">
+          <div class="sk-overlay-icon"><i class="fa-solid fa-circle-info"></i></div>
+          <span class="sk-overlay-txt">View Details</span>
+        </div>
+        <div class="sk-icon"><i class="${s.icon}" style="-webkit-text-fill-color:${s.color};color:${s.color}"></i></div>
+        <div class="sk-name">${s.name}</div>
+        <div class="sk-pct">${s.pct}%</div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="width:${s.pct}%"></div></div>
+      </div>`,
+          )
+          .join("");
+        grid
+          .querySelectorAll(".sk-card")
+          .forEach((c) =>
+            c.addEventListener("click", () => openSkillPopup(c.dataset.name)),
+          );
+      }
+      renderSkills("all");
+      document.querySelectorAll(".cat-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document
+            .querySelectorAll(".cat-btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderSkills(btn.dataset.cat);
+        });
+      });
+
+      /* ══════════════════════════════════════
+     SKILL POPUP
+  ══════════════════════════════════════ */
+      function openSkillPopup(name) {
+        const s = skills.find((x) => x.name === name);
+        if (!s) return;
+        document.getElementById("skBanner").style.background =
+          `linear-gradient(135deg, ${s.color}22, ${s.color}08)`;
+        document.getElementById("skIconWrap").innerHTML =
+          `<i class="${s.icon}" style="color:${s.color};-webkit-text-fill-color:${s.color}"></i>`;
+        document.getElementById("skName").textContent = s.name;
+        document.getElementById("skCat").textContent = catLabels[s.cat];
+        document.getElementById("skDesc").textContent = s.desc;
+        document.getElementById("skUses").innerHTML = s.uses
+          .map((u) => `<span class="sk-use-chip">${u}</span>`)
+          .join("");
+        /* ring */
+        const circ = Math.PI * 2 * 45;
+        const circle = document.getElementById("skCircle");
+        circle.style.transition = "none";
+        circle.style.strokeDashoffset = circ;
+        document.getElementById("skCirclePct").textContent = "0%";
+        setTimeout(() => {
+          circle.style.transition = "stroke-dashoffset 1s ease";
+          circle.style.strokeDashoffset = circ - (circ * s.pct) / 100;
+          let cur = 0;
+          const step = s.pct / 40;
+          const t = setInterval(() => {
+            cur = Math.min(cur + step, s.pct);
+            document.getElementById("skCirclePct").textContent =
+              Math.round(cur) + "%";
+            if (cur >= s.pct) clearInterval(t);
+          }, 25);
+        }, 200);
+        /* level bars */
+        const level = getLevel(s.pct);
+        document.querySelectorAll(".sk-level-bar").forEach((bar, i) => {
+          bar.classList.remove("filled");
+          setTimeout(
+            () => {
+              if (i < level) bar.classList.add("filled");
+            },
+            300 + i * 80,
+          );
+        });
+        document.getElementById("skOverlay").classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeSkillPopup() {
+        document.getElementById("skOverlay").classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      document
+        .getElementById("skClose")
+        .addEventListener("click", closeSkillPopup);
+      document.getElementById("skOverlay").addEventListener("click", (e) => {
+        if (e.target === document.getElementById("skOverlay"))
+          closeSkillPopup();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeSkillPopup();
+          closeLightbox();
+        }
+      });
+
+      /* ══════════════════════════════════════
+     PROJECTS DATA
+  ══════════════════════════════════════ */
+      const projects = [
+        {
+          id: 0,
+          cat: "laravel",
+          badge: "Laravel",
+          badgeColor: "#0ea5e9",
+          thumb: null,
+          thumbPh: "Laravel",
+          title: "E-Commerce Platform",
+          techs: ["Laravel", "PHP", "MySQL", "Bootstrap"],
+          date: "2023",
+          desc: "A full-featured e-commerce platform with product management, cart, checkout flow, order tracking, and Stripe payment integration. Built with Laravel MVC architecture and optimised MySQL queries.",
+          longDesc:
+            "Features include: admin dashboard, product categories & variants, user authentication, cart & wishlist, order management, email notifications, and responsive frontend.",
+          liveUrl: "#",
+          codeUrl: "#",
+          isDesign: false,
+        },
+        {
+          id: 1,
+          cat: "vue",
+          badge: "Full Stack",
+          badgeColor: "#06b6d4",
+          thumb: null,
+          thumbPh: "Vue + Laravel",
+          title: "Task Management App",
+          techs: ["Vue.js", "Laravel", "REST API", "MySQL"],
+          date: "2023",
+          desc: "A real-time task management application with drag-and-drop boards, team collaboration, and live notifications. Vue.js SPA communicates with a Laravel REST API backend.",
+          longDesc:
+            "Includes Kanban boards, task assignments, due dates, file attachments, real-time updates via polling, user roles, and a clean responsive interface.",
+          liveUrl: "#",
+          codeUrl: "#",
+          isDesign: false,
+        },
+        {
+          id: 2,
+          cat: "php",
+          badge: "PHP",
+          badgeColor: "#f59e0b",
+          thumb: null,
+          thumbPh: "PHP App",
+          title: "School Management System",
+          techs: ["PHP", "MySQL", "Bootstrap", "jQuery"],
+          date: "2022",
+          desc: "Comprehensive school management system with separate portals for students, teachers, and administrators. Handles attendance, grades, timetables, and report generation.",
+          longDesc:
+            "Key modules: student enrollment, class scheduling, exam & grade management, attendance tracking, fee management, and PDF report generation.",
+          liveUrl: "#",
+          codeUrl: "#",
+          isDesign: false,
+        },
+
+        {
+          id: 3,
+          cat: "laravel",
+          badge: "Laravel",
+          badgeColor: "#0ea5e9",
+          thumb: null,
+          thumbPh: "Livewire CMS",
+          title: "Blog & CMS Platform",
+          techs: ["Laravel", "Livewire", "Tailwind CSS", "Alpine.js"],
+          date: "2024",
+          desc: "A dynamic blog platform with a full admin CMS powered by Laravel Livewire for reactive, real-time UI — no page reloads. Supports categories, tags, rich text editor, and SEO meta management.",
+          longDesc:
+            "Features: post editor with Quill.js, category & tag system, media library, comment moderation, SEO settings, dark mode, and a fully responsive public-facing blog.",
+          liveUrl: "#",
+          codeUrl: "#",
+          isDesign: false,
+        },
+        {
+          id: 4,
+          cat: "design",
+          badge: "Illustration",
+          badgeColor: "#a855f7",
+          thumb: "./img/web img/img3.png",
+          thumbPh: "Illustration",
+          title: "Natural Vector Illustration",
+          techs: ["Adobe Illustrator", "Vector Art", "Digital Art"],
+          date: "2022",
+          desc: "A detailed nature-themed vector illustration of a tiny forest scene, crafted entirely in Adobe Illustrator with rich layering, depth, and hand-crafted details.",
+          longDesc:
+            "Created using complex vector paths, gradient meshes, and custom brushes. Showcases mastery of Illustrator tools for digital illustration and art direction.",
+          liveUrl: "#",
+          codeUrl: null,
+          isDesign: true,
+          designImages: [
+            {
+              src: "./img/web img/img1.png",
+              label: "Final Artwork",
+            },
+            {
+              src: "./img/web img/img2.png",
+              label: "Detail View",
+            },
+            {
+              src: "./img/web img/img3.png",
+              label: "Colour Study",
+            },
+          ],
+        },
+        {
+          id: 5,
+          cat: "design",
+          badge: "Logo Design",
+          badgeColor: "#a855f7",
+          thumb: "./img/main logo.png",
+          thumbPh: "Logo Pack",
+          title: "Modern Logo Design Pack",
+          techs: ["Logo Design", "Branding", "Figma", "Illustrator"],
+          date: "2022",
+          desc: "A curated collection of distinctive, memorable logos created for international clients on Freelancer.com. Each logo is crafted to capture the brand's unique spirit and identity.",
+          longDesc:
+            "Includes logotypes, icon marks, and combination marks across various industries. Delivered in multiple formats: SVG, PNG, PDF with full brand guidelines.",
+          liveUrl: "#",
+          codeUrl: null,
+          isDesign: true,
+          designImages: [
+            { src: "./img/main logo.png", label: "Main Logo" },
+            { src: "./img/logo.png", label: "Logo Variant" },
+            { src: "./img/main logo.png", label: "Dark Version" },
+            { src: "./img/logo.png", label: "Brand Mark" },
+          ],
+        },
+      ];
+
+      /* ══════════════════════════════════════
+     PROJECTS RENDER — 6 card limit
+  ══════════════════════════════════════ */
+      const CARD_LIMIT = 6;
+      let currentFilter = "all";
+
+      function makeCardHTML(p) {
+        return `
+      <div class="proj-card" data-id="${p.id}" data-cat="${p.cat}">
+        <div class="proj-thumb">
+          ${p.thumb ? `<img src="${p.thumb}" alt="${p.title}" loading="lazy">` : `<span class="proj-thumb-ph">${p.thumbPh}</span>`}
+          <span class="proj-badge" style="background:${p.badgeColor}">${p.badge}</span>
+          <div class="proj-overlay">
+            <div class="proj-overlay-icon"><i class="fa-solid fa-expand"></i></div>
+            <span class="proj-overlay-txt">${p.isDesign ? "View Design" : "View Details"}</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-techs">${p.techs.map((t) => `<span class="tech-tag">${t}</span>`).join("")}</div>
+          <h4 class="proj-title">${p.title}</h4>
+          <p class="proj-desc">${p.desc.substring(0, 110)}...</p>
+        </div>
+      </div>`;
+      }
+
+      function attachCardClicks(container) {
+        container
+          .querySelectorAll(".proj-card")
+          .forEach((c) =>
+            c.addEventListener("click", () =>
+              openLightbox(parseInt(c.dataset.id)),
+            ),
+          );
+      }
+
+      function injectProjCards(grid, list) {
+        grid.innerHTML = list.map(makeCardHTML).join("");
+        grid.querySelectorAll(".proj-card").forEach((c, i) => {
+          c.classList.add("p-enter");
+          c.style.animationDelay = `${i * 0.06}s`;
+        });
+        attachCardClicks(grid);
+      }
+
+      function renderProjects(filter, animated) {
+        currentFilter = filter;
+        const grid = document.getElementById("projGrid");
+        const list =
+          filter === "all"
+            ? projects
+            : projects.filter((p) => p.cat === filter);
+        const visible = list.slice(0, CARD_LIMIT);
+        const hidden = list.slice(CARD_LIMIT);
+
+        if (animated && grid.children.length > 0) {
+          const cards = [...grid.querySelectorAll(".proj-card")];
+          cards.forEach((c, i) => {
+            c.style.animationDelay = `${i * 0.04}s`;
+            c.classList.add("p-exit");
+          });
+          setTimeout(
+            () => injectProjCards(grid, visible),
+            200 + cards.length * 40,
+          );
+        } else {
+          injectProjCards(grid, visible);
+        }
+
+        const ew = document.getElementById("viewMoreWrap");
+        if (ew) ew.remove();
+        if (hidden.length > 0) {
+          const wrap = document.createElement("div");
+          wrap.className = "view-more-wrap";
+          wrap.id = "viewMoreWrap";
+          wrap.innerHTML = `<button class="view-more-btn" id="viewMoreBtn"><i class="fa-solid fa-grid-2"></i><span>View All Projects</span><span class="proj-count-badge">+${hidden.length} more</span></button>`;
+          grid.insertAdjacentElement("afterend", wrap);
+          document
+            .getElementById("viewMoreBtn")
+            .addEventListener("click", openAllProjectsPage);
+        }
+      }
+
+      renderProjects("all", false);
+
+      document.querySelectorAll("#projects .filt-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document
+            .querySelectorAll("#projects .filt-btn")
+            .forEach((b) => b.classList.remove("on"));
+          btn.classList.add("on");
+          renderProjects(btn.dataset.filter, true);
+        });
+      });
+
+      /* ══════════════════════════════════════
+     ALL PROJECTS PAGE
+  ══════════════════════════════════════ */
+      let apCurrentFilter = "all";
+
+      function openAllProjectsPage() {
+        const page = document.getElementById("allProjectsPage");
+        page.classList.add("open");
+        document.body.style.overflow = "hidden";
+        renderApGrid("all");
+        /* sync filter buttons */
+        document.querySelectorAll("#apFilter .filt-btn").forEach((b) => {
+          b.classList.toggle("on", b.dataset.filter === "all");
+        });
+      }
+
+      function closeAllProjectsPage() {
+        document.getElementById("allProjectsPage").classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      document
+        .getElementById("apBack")
+        .addEventListener("click", closeAllProjectsPage);
+
+      function renderApGrid(filter) {
+        apCurrentFilter = filter;
+        const grid = document.getElementById("apGrid");
+        const list =
+          filter === "all"
+            ? projects
+            : projects.filter((p) => p.cat === filter);
+        document.getElementById("apSubCount").textContent =
+          `${list.length} project${list.length !== 1 ? "s" : ""} found`;
+        grid.innerHTML = list.map(makeCardHTML).join("");
+        attachCardClicks(grid);
+      }
+
+      document.querySelectorAll("#apFilter .filt-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document
+            .querySelectorAll("#apFilter .filt-btn")
+            .forEach((b) => b.classList.remove("on"));
+          btn.classList.add("on");
+          renderApGrid(btn.dataset.filter);
+        });
+      });
+
+      /* ══════════════════════════════════════
+     LIGHTBOX
+  ══════════════════════════════════════ */
+      let currentId = 0;
+
+      function getFilteredIds() {
+        const page = document.getElementById("allProjectsPage");
+        const filter = page.classList.contains("open")
+          ? apCurrentFilter
+          : currentFilter;
+        return (
+          filter === "all" ? projects : projects.filter((p) => p.cat === filter)
+        ).map((p) => p.id);
+      }
+
+      function openLightbox(id) {
+        currentId = id;
+        renderLbContent(id);
+        const overlay = document.getElementById("lbOverlay");
+        overlay.classList.add("open");
+        document.body.style.overflow = "hidden";
+        updateNavBtns();
+      }
+
+      function closeLightbox() {
+        document.getElementById("lbOverlay").classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      function renderLbContent(id) {
+        const p = projects.find((x) => x.id === id);
+        const ids = getFilteredIds();
+        const idx = ids.indexOf(id);
+        const lbLeft = document.getElementById("lbLeft");
+        const lbRight = document.getElementById("lbRight");
+
+        /* ── feature bullet points ── */
+        const featureMap = {
+          0: [
+            "Admin dashboard with full product & order management",
+            "Stripe payment gateway integration",
+            "User auth, cart, wishlist & order tracking",
+            "Optimised MySQL queries for performance",
+          ],
+          1: [
+            "Kanban boards with drag-and-drop task cards",
+            "Team collaboration with role-based access",
+            "Due dates, file attachments & comments",
+            "Real-time UI updates via polling",
+          ],
+          2: [
+            "Student, teacher & admin separate portals",
+            "Attendance tracking & grade management",
+            "Exam scheduling & timetable generation",
+            "PDF report generation for all modules",
+          ],
+          3: [
+            "Quill.js rich text editor for posts",
+            "Category, tag & media library system",
+            "SEO meta settings per post",
+            "Reactive UI — zero page reloads with Livewire",
+          ],
+          4: [
+            "Created with Adobe Illustrator vector tools",
+            "Complex layered paths & gradient meshes",
+            "Custom brushes for natural depth & texture",
+            "Delivered in SVG & high-resolution PNG",
+          ],
+          5: [
+            "Logotypes, icon marks & combination marks",
+            "Designed for multiple industries",
+            "Delivered with full brand guidelines",
+            "SVG, PNG & PDF formats included",
+          ],
+        };
+        const features = featureMap[p.id] || [];
+
+        /* ── images for left panel ── */
+        const images = p.isDesign
+          ? p.designImages
+          : [
+              { src: p.thumb, label: "Preview" },
+              { src: null, label: "Dashboard" },
+              { src: null, label: "Mobile" },
+            ];
+
+        let activeImg = 0;
+
+        function buildLeft() {
+          const img = images[activeImg];
+          lbLeft.innerHTML = `
+        <div class="lb-cat-strip">
+          <span class="lb-badge-pill" style="background:${p.badgeColor}">${p.badge}</span>
+          <span class="lb-proj-num">${idx + 1} / ${ids.length}</span>
+        </div>
+        <div class="lb-visual" id="lbVisual">
+          ${
+            img && img.src
+              ? `<img src="${img.src}" alt="${img.label}"
+                onerror="this.outerHTML='<div class=\\'lb-visual-ph\\'>${p.thumbPh}</div>'">`
+              : `<div class="lb-visual-ph">${img ? img.label : p.thumbPh}</div>`
+          }
+        </div>
+        ${
+          images.length > 1
+            ? `
+        <div class="lb-thumb-strip">
+          ${images
+            .map(
+              (im, i) => `
+            <div class="lb-thumb ${i === activeImg ? "active" : ""}" data-i="${i}">
+              ${
+                im.src
+                  ? `<img src="${im.src}" alt="${im.label}" onerror="this.outerHTML='<span class=\\'lb-thumb-ph\\'>${im.label}</span>'">`
+                  : `<span class="lb-thumb-ph">${im.label}</span>`
+              }
+            </div>`,
+            )
+            .join("")}
+        </div>`
+            : ""
+        }`;
+
+          /* thumbnail click → swap main visual with fade */
+          lbLeft.querySelectorAll(".lb-thumb").forEach((t) => {
+            t.addEventListener("click", () => {
+              activeImg = +t.dataset.i;
+              const visual = document.getElementById("lbVisual");
+              visual.style.opacity = "0";
+              visual.style.transform = "scale(.97)";
+              setTimeout(() => {
+                buildLeft();
+                const nv = document.getElementById("lbVisual");
+                nv.style.transition = "none";
+                nv.style.opacity = "0";
+                nv.style.transform = "scale(.97)";
+                requestAnimationFrame(() => {
+                  nv.style.transition =
+                    "opacity .35s ease, transform .35s ease";
+                  nv.style.opacity = "1";
+                  nv.style.transform = "scale(1)";
+                });
+              }, 180);
+            });
+          });
+        }
+
+        function buildRight() {
+          lbRight.innerHTML = `
+        <div class="lb-details">
+          <div class="lb-eyebrow">
+            <span class="lb-cat-label">${p.badge}</span>
+            <span class="lb-sep"></span>
+            <span class="lb-year">${p.date}</span>
+          </div>
+          <h2 class="lb-title">${p.title}</h2>
+          <p class="lb-desc">${p.desc}</p>
+          <ul class="lb-features">
+            ${features.map((f) => `<li><span class="lb-feat-dot"></span>${f}</li>`).join("")}
+          </ul>
+          <div class="lb-techs">
+            ${p.techs.map((t) => `<span class="lb-tech">${t}</span>`).join("")}
+          </div>
+        </div>
+        <div class="lb-rule"></div>
+        <div class="lb-actions">
+          <a href="${p.liveUrl}" class="lb-btn solid">
+            <i class="fa-solid fa-eye"></i>
+            ${p.isDesign ? "View Project" : "Live Demo"}
+          </a>
+          ${p.codeUrl ? `<a href="${p.codeUrl}" class="lb-btn ghost"><i class="fa-brands fa-github"></i> Source Code</a>` : ""}
+        </div>`;
+        }
+
+        buildLeft();
+        buildRight();
+        updateNavBtns();
+      }
+
+      function updateNavBtns() {
+        const ids = getFilteredIds();
+        const idx = ids.indexOf(currentId);
+        document.getElementById("lbPrev").style.display =
+          idx > 0 ? "flex" : "none";
+        document.getElementById("lbNext").style.display =
+          idx < ids.length - 1 ? "flex" : "none";
+      }
+
+      document
+        .getElementById("lbClose")
+        .addEventListener("click", closeLightbox);
+      document.getElementById("lbOverlay").addEventListener("click", (e) => {
+        if (e.target === document.getElementById("lbOverlay")) closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (!document.getElementById("lbOverlay").classList.contains("open"))
+          return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") navigateLb(-1);
+        if (e.key === "ArrowRight") navigateLb(1);
+      });
+
+      function navigateLb(dir) {
+        const ids = getFilteredIds();
+        const idx = ids.indexOf(currentId);
+        const next = idx + dir;
+        if (next >= 0 && next < ids.length) {
+          currentId = ids[next];
+          renderLbContent(currentId);
+          updateNavBtns();
+          document.getElementById("lbBox").scrollTop = 0;
+        }
+      }
+
+      document
+        .getElementById("lbPrev")
+        .addEventListener("click", () => navigateLb(-1));
+      document
+        .getElementById("lbNext")
+        .addEventListener("click", () => navigateLb(1));
+
+      /* ══════════════════════════════════════
+     THEME TOGGLE
+  ══════════════════════════════════════ */
+      const themeBtn = document.getElementById("themeBtn");
+      const html = document.documentElement;
+      themeBtn.addEventListener("click", () => {
+        const dark = html.getAttribute("data-theme") === "dark";
+        html.setAttribute("data-theme", dark ? "light" : "dark");
+        themeBtn.innerHTML = dark
+          ? '<i class="fa-solid fa-moon"></i>'
+          : '<i class="fa-solid fa-sun"></i>';
+      });
+
+      /* ══════════════════════════════════════
+     MOBILE MENU
+  ══════════════════════════════════════ */
+      document
+        .getElementById("hamBtn")
+        .addEventListener("click", () =>
+          document.getElementById("mobNav").classList.toggle("open"),
+        );
+      function closeMob() {
+        document.getElementById("mobNav").classList.remove("open");
+      }
+
+      /* ══════════════════════════════════════
+     SCROLL TO TOP
+  ══════════════════════════════════════ */
+      const stBtn = document.getElementById("scrollTop");
+      window.addEventListener("scroll", () => {
+        stBtn.classList.toggle("show", window.scrollY > 400);
+        document.getElementById("navbar").style.boxShadow =
+          window.scrollY > 20 ? "0 4px 30px rgba(0,0,0,.4)" : "none";
+      });
+      stBtn.addEventListener("click", () =>
+        window.scrollTo({ top: 0, behavior: "smooth" }),
+      );
+
+      /* ══════════════════════════════════════
+     FADE-IN OBSERVER
+  ══════════════════════════════════════ */
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add("visible");
+          });
+        },
+        { threshold: 0.1 },
+      );
+      document.querySelectorAll(".fade-in").forEach((el) => io.observe(el));
+      /* ══════════════════════════════════════
+     LOADING SCREEN ENGINE
+  ══════════════════════════════════════ */
+      (function () {
+        const loader = document.getElementById("loader");
+        const bar = document.getElementById("ldBar");
+        const pct = document.getElementById("ldPct");
+        const status = document.getElementById("ldStatus");
+        const ring = document.getElementById("ringProgress");
+        const CIRC = 251.2; /* 2π × r40 */
+
+        const steps = [
+          { at: 10, msg: "Loading assets..." },
+          { at: 25, msg: "Building components..." },
+          { at: 42, msg: "Rendering UI..." },
+          { at: 58, msg: "Applying styles..." },
+          { at: 72, msg: "Connecting scripts..." },
+          { at: 85, msg: "Almost ready..." },
+          { at: 95, msg: "Polishing details..." },
+          { at: 100, msg: "Welcome!" },
+        ];
+
+        const dots = [0, 1, 2, 3, 4, 5, 6].map((i) =>
+          document.getElementById("sd" + i),
+        );
+        let current = 0;
+        let stepIdx = 0;
+        const totalDuration = 2800; /* ms total */
+        const interval = 28; /* tick every 28ms */
+        const increment = 100 / (totalDuration / interval);
+
+        const timer = setInterval(() => {
+          current = Math.min(current + increment + Math.random() * 0.8, 100);
+          const rounded = Math.floor(current);
+
+          /* update bar */
+          bar.style.width = rounded + "%";
+          pct.textContent = rounded + "%";
+          ring.style.strokeDashoffset = CIRC - (CIRC * rounded) / 100;
+
+          /* update status text */
+          const step = steps.find(
+            (s) => rounded <= s.at && s.at > (steps[stepIdx - 1]?.at ?? -1),
+          );
+          if (step && step !== steps[stepIdx]) {
+            stepIdx = steps.indexOf(step);
+            status.style.opacity = "0";
+            setTimeout(() => {
+              status.textContent = step.msg;
+              status.style.transition = "opacity .3s";
+              status.style.opacity = "1";
+            }, 150);
+          }
+
+          /* light up skill dots progressively */
+          const dotIdx = Math.floor((rounded / 100) * dots.length);
+          dots.forEach((d, i) => d.classList.toggle("on", i < dotIdx));
+
+          /* finish */
+          if (current >= 100) {
+            clearInterval(timer);
+            setTimeout(() => {
+              loader.classList.add("exit");
+              document.body.classList.remove("loading");
+              setTimeout(() => {
+                loader.style.display = "none";
+              }, 900);
+            }, 400);
+          }
+        }, interval);
+      })();
+    </script>
+  </body>
+</html>
