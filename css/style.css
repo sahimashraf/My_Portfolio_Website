@@ -1744,6 +1744,10 @@
         gap: 4rem;
         align-items: start;
       }
+      .contact-form-outer {
+        width: 100%;
+        min-width: 0;
+      }
 
       .contact-left h3 {
         font-size: 1.5rem;
@@ -1990,9 +1994,17 @@
         .resume-grid {
           grid-template-columns: 1fr;
         }
-        .contact-layout {
-          grid-template-columns: 1fr;
-        }
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+      .contact-form-outer {
+        width: 100%;
+      }
+      .contact-form-wrap {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 1.5rem;
+      }
         .services-grid {
           grid-template-columns: 1fr;
         }
